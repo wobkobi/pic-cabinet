@@ -1,7 +1,11 @@
 {
-  "version": "0.36.0",
-  "notes": "### Notifications\n\n- New: Clicking the update notification opens Settings > About to install it, clicking the inbox notification opens History, and clicking the tray notice opens the window.\n\n### Toasts\n\n- Fixed: Sending photos to the Recycle Bin one after another shows one result instead of a pile covering the photo; earlier ones can still be undone from History.",
+  "version": "0.36.1-beta.1",
+  "notes": "### Source files\n\n- Changed: Text files now check out with LF line endings on every machine, so formatting no longer shows unchanged files as modified on Windows.",
   "changes": [
+    {
+      "version": "0.36.1",
+      "notes": "### Source files\n\n- Changed: Text files now check out with LF line endings on every machine, so formatting no longer shows unchanged files as modified on Windows."
+    },
     {
       "version": "0.36.0",
       "notes": "### Notifications\n\n- New: Clicking the update notification opens Settings > About to install it, clicking the inbox notification opens History, and clicking the tray notice opens the window.\n\n### Toasts\n\n- Fixed: Sending photos to the Recycle Bin one after another shows one result instead of a pile covering the photo; earlier ones can still be undone from History."
@@ -319,11 +323,11 @@
       "notes": "### Added\n\n- Tauri app shell with system tray, close-to-tray, single instance and start with Windows.\n- First-run library folder picker and settings page.\n- Pinned ExifTool download for the installer."
     }
   ],
-  "pub_date": "2026-11-18T12:31:17.831Z",
+  "pub_date": "2026-12-14T04:15:49.690Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa2JqNDlENUphR2VFSDBabE14Y3kwSy9Jam9Nc2JHenVOMXhITkNCS3NwdFJ5MnVNQlRISjFBMG5kcU4wdnY4eTB5OXVicHYwNnB0SzVPV1ZVbDBHNTRVcVJTQjRsVndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDA1MDc3CWZpbGU6UGljIENhYmluZXRfMC4zNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjM2LjAKeUNEcllQbitpdlExaDNhOHlQakgveThVcVFTYWUvYkZ1aCtRdlNBcU9Udys4VDBZYlAySDN4bjl1U3Fidkp1MmdqaHFIdmRzVUY5cHhJTHoxM1NrQVE9PQo=",
-      "url": "https://github.com/wobkobi/pic-cabinet/releases/download/v0.36.0/Pic-Cabinet_0.36.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa2JqNDlENUphR1FjNUpKc0diK0gvSTMvSThJdk96eklKeTEraXFiMGhKVzVnL21WNkRWN3dVczJ6Zi9XWldFM2lzdDNyYjBQS25XSEg1NlpMZGJ0SkxqSHhFbjFhZ0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjIxNzQ5CWZpbGU6UGljIENhYmluZXRfMC4zNi4xLWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zNi4xLWJldGEuMQp6QmRjc09qcEw1TXp5MEQ5OElLRjlxVnRxVVF5clJlSDk4REQ4WFlLcGhzWmR6OEhHYUdRcWdOUnR2bzgxZDZVWXZpRjVuVm5SOU9ta0Rya2hTRU9DZz09Cg==",
+      "url": "https://github.com/wobkobi/pic-cabinet/releases/download/v0.36.1-beta.1/Pic-Cabinet_0.36.1-beta.1_x64-setup.exe"
     }
   }
 }
